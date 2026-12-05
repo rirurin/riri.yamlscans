@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1
+
+Fix crash when reading a non-empty scan YAML with no documents (comments only)
+
 ## 1.3.0
 
 Added the following methods for `SHAssemblyFunction`, `SHAssemblyFunction<TFunction>` and `SHFunction2<TFunction>`:

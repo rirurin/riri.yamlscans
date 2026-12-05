@@ -482,6 +482,7 @@ public class ScanModel(List<ScanEntry> entries)
         if (string.IsNullOrEmpty(yaml)) return new ScanModel([]);
         var reader = new YamlStream();
         reader.Load(new StringReader(yaml));
+        if (reader.Documents.Count < 1) return new ScanModel([]);
         var root = reader.Documents[0].RootNode.Cast<YamlMappingNode>() 
                    ?? throw new Exception("Expected a mapping at the top-level");
         return FromNode(root);
